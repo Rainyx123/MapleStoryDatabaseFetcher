@@ -1,5 +1,5 @@
 {
-    "fetch_time": "2026-12-09 08:25:29",
+    "fetch_time": "2026-12-10 11:56:40",
     "events": [
         {
             "type": "character_start",
@@ -26,7 +26,7 @@
                 "access_flag": "false",
                 "liberation_quest_clear": "0"
             },
-            "timestamp": "2026-12-09T16:25:28"
+            "timestamp": "2026-12-10T19:56:39"
         },
         {
             "type": "block",
@@ -253,7 +253,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-08T16:56:07"
+            "timestamp": "2026-12-09T16:25:30"
         },
         {
             "type": "block",
@@ -384,7 +384,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-08T16:56:08"
+            "timestamp": "2026-12-09T16:25:30"
         },
         {
             "type": "block",
@@ -405,7 +405,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-08T16:56:08"
+            "timestamp": "2026-12-09T16:25:30"
         },
         {
             "type": "block",
@@ -420,7 +420,7 @@
                 "handicraft_level": 10,
                 "charm_level": 34
             },
-            "timestamp": "2026-12-08T16:56:09"
+            "timestamp": "2026-12-09T16:25:31"
         },
         {
             "type": "block",
@@ -509,7 +509,7 @@
                     ]
                 }
             },
-            "timestamp": "2026-12-08T16:56:09"
+            "timestamp": "2026-12-09T16:25:31"
         },
         {
             "type": "block",
@@ -1097,7 +1097,7 @@
                             "skill_effect_next": null
                         },
                         {
-                            "skill_name": "閃擊強化",
+                            "skill_name": "榮耀之翼：極致龍劍風強化",
                             "skill_description": "[等級上限 : 60]\r\n強化閃擊。\n\n20級：最大可攻擊對象+1\n40級：無視怪物防禦率增加20%",
                             "skill_level": 60,
                             "skill_effect": "閃擊的最終傷害增加420%",
@@ -1319,7 +1319,7 @@
                             "skill_effect_next": null
                         },
                         {
-                            "skill_name": "劍域-持續",
+                            "skill_name": "劍域-強化",
                             "skill_description": "[等級上限 : 1]\r\n增加劍域的持續時間。",
                             "skill_level": 1,
                             "skill_effect": "持續時間增加4秒",
@@ -1392,7 +1392,7 @@
                     ]
                 }
             ],
-            "timestamp": "2026-12-08T16:56:13"
+            "timestamp": "2026-12-09T16:25:35"
         },
         {
             "type": "block",
@@ -14632,7 +14632,7 @@
                 "dragon_equipment": [],
                 "mechanic_equipment": []
             },
-            "timestamp": "2026-12-08T16:56:14"
+            "timestamp": "2026-12-09T16:25:36"
         },
         {
             "type": "block",
@@ -14695,7 +14695,7 @@
                 "android_preset_2": null,
                 "android_preset_3": null
             },
-            "timestamp": "2026-12-08T16:56:14"
+            "timestamp": "2026-12-09T16:25:36"
         },
         {
             "type": "block",
@@ -15089,7 +15089,7 @@
                     "skill_icon": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KEKCLFODIB"
                 }
             },
-            "timestamp": "2026-12-08T16:56:15"
+            "timestamp": "2026-12-09T16:25:37"
         },
         {
             "type": "character_done",
