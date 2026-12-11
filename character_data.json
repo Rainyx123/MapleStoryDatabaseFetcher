@@ -1,5 +1,5 @@
 {
-    "fetch_time": "2026-12-10 11:56:40",
+    "fetch_time": "2026-12-11 12:41:43",
     "events": [
         {
             "type": "character_start",
@@ -26,7 +26,7 @@
                 "access_flag": "false",
                 "liberation_quest_clear": "0"
             },
-            "timestamp": "2026-12-10T19:56:39"
+            "timestamp": "2026-12-11T20:41:41"
         },
         {
             "type": "block",
@@ -253,7 +253,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-09T16:25:30"
+            "timestamp": "2026-12-10T19:56:40"
         },
         {
             "type": "block",
@@ -384,7 +384,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-09T16:25:30"
+            "timestamp": "2026-12-10T19:56:41"
         },
         {
             "type": "block",
@@ -405,7 +405,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-09T16:25:30"
+            "timestamp": "2026-12-10T19:56:41"
         },
         {
             "type": "block",
@@ -420,7 +420,7 @@
                 "handicraft_level": 10,
                 "charm_level": 34
             },
-            "timestamp": "2026-12-09T16:25:31"
+            "timestamp": "2026-12-10T19:56:41"
         },
         {
             "type": "block",
@@ -509,7 +509,7 @@
                     ]
                 }
             },
-            "timestamp": "2026-12-09T16:25:31"
+            "timestamp": "2026-12-10T19:56:42"
         },
         {
             "type": "block",
@@ -1392,7 +1392,7 @@
                     ]
                 }
             ],
-            "timestamp": "2026-12-09T16:25:35"
+            "timestamp": "2026-12-10T19:56:46"
         },
         {
             "type": "block",
@@ -14632,7 +14632,7 @@
                 "dragon_equipment": [],
                 "mechanic_equipment": []
             },
-            "timestamp": "2026-12-09T16:25:36"
+            "timestamp": "2026-12-10T19:56:46"
         },
         {
             "type": "block",
@@ -14695,7 +14695,7 @@
                 "android_preset_2": null,
                 "android_preset_3": null
             },
-            "timestamp": "2026-12-09T16:25:36"
+            "timestamp": "2026-12-10T19:56:47"
         },
         {
             "type": "block",
@@ -15089,7 +15089,7 @@
                     "skill_icon": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KEKCLFODIB"
                 }
             },
-            "timestamp": "2026-12-09T16:25:37"
+            "timestamp": "2026-12-10T19:56:48"
         },
         {
             "type": "character_done",
