@@ -1,5 +1,5 @@
 {
-    "fetch_time": "2026-12-15 17:29:10",
+    "fetch_time": "2026-12-16 10:30:38",
     "events": [
         {
             "type": "character_start",
@@ -253,7 +253,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-14T19:25:27"
+            "timestamp": "2026-12-16T01:29:11"
         },
         {
             "type": "block",
@@ -384,7 +384,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-14T19:25:28"
+            "timestamp": "2026-12-16T01:29:11"
         },
         {
             "type": "block",
@@ -405,7 +405,7 @@
                     }
                 ]
             },
-            "timestamp": "2026-12-14T19:25:28"
+            "timestamp": "2026-12-16T01:29:12"
         },
         {
             "type": "block",
@@ -420,7 +420,7 @@
                 "handicraft_level": 10,
                 "charm_level": 34
             },
-            "timestamp": "2026-12-14T19:25:28"
+            "timestamp": "2026-12-16T01:29:13"
         },
         {
             "type": "block",
@@ -509,7 +509,7 @@
                     ]
                 }
             },
-            "timestamp": "2026-12-14T19:25:29"
+            "timestamp": "2026-12-16T01:29:13"
         },
         {
             "type": "block",
@@ -1081,7 +1081,7 @@
                             "skill_effect_next": "消耗100 HP，持續50秒。使用時將恢復25%HP，共可使用15次\n在持續時間結束前消失時，將生成神聖之痕直到剩餘的持續時間耗盡\n冷卻時間為70秒\n[被動效果：全屬性增加4]"
                         },
                         {
-                            "skill_name": "行星強化",
+                            "skill_name": "平砍強化",
                             "skill_description": "[等級上限 : 60]\r\n強化行星。\n\n20級：最大可攻擊對象+1\n40級：無視怪物防禦率增加20%",
                             "skill_level": 60,
                             "skill_effect": "行星的最終傷害增加420%",
@@ -1392,7 +1392,7 @@
                     ]
                 }
             ],
-            "timestamp": "2026-12-14T19:25:33"
+            "timestamp": "2026-12-16T01:29:19"
         },
         {
             "type": "block",
@@ -14632,7 +14632,7 @@
                 "dragon_equipment": [],
                 "mechanic_equipment": []
             },
-            "timestamp": "2026-12-14T19:25:33"
+            "timestamp": "2026-12-16T01:29:20"
         },
         {
             "type": "block",
@@ -14695,7 +14695,7 @@
                 "android_preset_2": null,
                 "android_preset_3": null
             },
-            "timestamp": "2026-12-14T19:25:33"
+            "timestamp": "2026-12-16T01:29:20"
         },
         {
             "type": "block",
@@ -15089,7 +15089,7 @@
                     "skill_icon": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KEKCLFODIB"
                 }
             },
-            "timestamp": "2026-12-14T19:25:34"
+            "timestamp": "2026-12-16T01:29:21"
         },
         {
             "type": "character_done",
